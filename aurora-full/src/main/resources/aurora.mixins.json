@@ -1,1 +1,0 @@
-{"required":true,"package":"aurora.mixin","compatibilityLevel":"JAVA_21","client":["MenuFpsMixin"],"injectors":{"defaultRequire":1}}
